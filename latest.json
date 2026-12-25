@@ -1,0 +1,9 @@
+{
+ "versionCode": 10,
+ "versionName": "1.6",
+ "apk": "apk/CarScreen-1.6.apk",
+ "sha256": "1e7733f9c0d83423ba65d4047ca9858ef1a62dc7c394ebe00537e3ed427154d5",
+ "size": 55773320,
+ "notes_ar": "عداد سرعة أكثر سلاسة بين قراءات GPS، وبحث يجد أماكن أكثر، وخيار التحديث من داخل التطبيق.",
+ "notes_en": "Smoother speedometer between GPS readings, search that finds more places, and updates from inside the app."
+}
