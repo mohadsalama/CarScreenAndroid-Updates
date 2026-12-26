@@ -1,9 +1,9 @@
 {
- "versionCode": 10,
- "versionName": "1.6",
- "apk": "apk/CarScreen-1.6.apk",
- "sha256": "1e7733f9c0d83423ba65d4047ca9858ef1a62dc7c394ebe00537e3ed427154d5",
- "size": 55773320,
- "notes_ar": "عداد سرعة أكثر سلاسة بين قراءات GPS، وبحث يجد أماكن أكثر، وخيار التحديث من داخل التطبيق.",
- "notes_en": "Smoother speedometer between GPS readings, search that finds more places, and updates from inside the app."
+ "versionCode": 11,
+ "versionName": "1.7",
+ "apk": "apk/CarScreen-1.7.apk",
+ "sha256": "a69511e6bdf71a41cd40a821a2bbca7c7b1eaefd1982322abcf05a75add1fcd8",
+ "size": 55792596,
+ "notes_ar": "شاشة إعداد الأذونات بعد التثبيت (مع الموقع طوال الوقت)، وزر «الإذاعة» في شريط الموسيقى، وعودة إذاعة القرآن تلقائيًا بعد توقف صوت الهاتف.",
+ "notes_en": "A permissions set-up screen after installing (with location all the time), a “Radio” button on the music bar, and the Quran radio coming back by itself after phone audio stops."
 }
