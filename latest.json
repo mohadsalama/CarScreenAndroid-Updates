@@ -1,9 +1,9 @@
 {
- "versionCode": 11,
- "versionName": "1.7",
- "apk": "apk/CarScreen-1.7.apk",
- "sha256": "a69511e6bdf71a41cd40a821a2bbca7c7b1eaefd1982322abcf05a75add1fcd8",
+ "versionCode": 12,
+ "versionName": "1.7.1",
+ "apk": "apk/CarScreen-1.7.1.apk",
+ "sha256": "e9409cff3788dea1a81fb62d32da862fcfe3c7d5cfe71b251a80e8e8d68a993a",
  "size": 55792596,
- "notes_ar": "شاشة إعداد الأذونات بعد التثبيت (مع الموقع طوال الوقت)، وزر «الإذاعة» في شريط الموسيقى، وعودة إذاعة القرآن تلقائيًا بعد توقف صوت الهاتف.",
- "notes_en": "A permissions set-up screen after installing (with location all the time), a “Radio” button on the music bar, and the Quran radio coming back by itself after phone audio stops."
+ "notes_ar": "خانة «مفتاح TomTom الخاص» في الإعدادات ← الملاحة. إذا رفض TomTom المفتاح يعمل التطبيق بخريطة الشوارع المفتوحة بدل أن يتعطل.",
+ "notes_en": "A “Your TomTom key” field in Settings › Navigation. If TomTom refuses the key, the app keeps working with the open street map."
 }
