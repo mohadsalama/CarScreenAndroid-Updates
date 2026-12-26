@@ -1,9 +1,9 @@
 {
- "versionCode": 12,
+ "versionCode": 13,
  "versionName": "1.7.1",
  "apk": "apk/CarScreen-1.7.1.apk",
- "sha256": "e9409cff3788dea1a81fb62d32da862fcfe3c7d5cfe71b251a80e8e8d68a993a",
+ "sha256": "0363729b4df0002e7d496027fcd2c8b5f415ac66cfad264f2ec08c0f668f416e",
  "size": 55792596,
- "notes_ar": "خانة «مفتاح TomTom الخاص» في الإعدادات ← الملاحة. إذا رفض TomTom المفتاح يعمل التطبيق بخريطة الشوارع المفتوحة بدل أن يتعطل.",
- "notes_en": "A “Your TomTom key” field in Settings › Navigation. If TomTom refuses the key, the app keeps working with the open street map."
+ "notes_ar": "خانة «مفتاح TomTom الخاص» في الإعدادات ← الملاحة، وخريطة الشوارع المفتوحة إذا رُفض المفتاح. الإذاعة لا تعود وحدها بعد صوت الهاتف: اضغطي زر «الإذاعة» في شريط الموسيقى.",
+ "notes_en": "A “Your TomTom key” field in Settings › Navigation, and the open street map if the key is refused. The radio no longer comes back by itself after phone audio: press “Radio” on the music bar."
 }
