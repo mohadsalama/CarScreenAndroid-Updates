@@ -1,9 +1,9 @@
 {
- "versionCode": 15,
+ "versionCode": 17,
  "versionName": "1.7.1",
  "apk": "apk/CarScreen-1.7.1.apk",
- "sha256": "c70a275604ec1748dc36cb6cd59fe83c529d05ab3d2d476430233ad0e0793688",
- "size": 53879749,
- "notes_ar": "تبويب «الخرائط» في الإعدادات: تحميل خرائط المدن (شوارع وقمر صناعي) للعمل بدون إنترنت، ومفتاح TomTom الخاص. زر «الطبقات» على الخريطة لاختيار قمر صناعي أو شوارع والزحمة. الإذاعة تعود فقط بزر «الإذاعة» بعد صوت الهاتف.",
- "notes_en": "A “Maps” tab in Settings: download city maps (streets and satellite) to use without internet, and your TomTom key. A “Layers” button on the map for satellite or streets and traffic. The radio comes back only with the “Radio” button after phone audio."
+ "sha256": "17f7674fd775b54d4184060ae4035e44b10b2797b0c5a7356cc3a99806492490",
+ "size": 53880865,
+ "notes_ar": "إصلاح تحميل خرائط المدن. زر الخريطة بالشاشة الكاملة (الملاحة تستمر) مع مربع السرعة وشريط أذان صغير. صناديق الخريطة شفافة، واندماج أضيق بين الخريطة والجهة اليمنى.",
+ "notes_en": "City map downloads fixed. Full-screen map button (guidance keeps running) with a speed bubble and a small adhan bar. See-through map boxes and a narrower fade between the map and the right side."
 }
