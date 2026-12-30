@@ -1,9 +1,9 @@
 {
- "versionCode": 17,
+ "versionCode": 18,
  "versionName": "1.7.1",
  "apk": "apk/CarScreen-1.7.1.apk",
- "sha256": "17f7674fd775b54d4184060ae4035e44b10b2797b0c5a7356cc3a99806492490",
- "size": 53880865,
- "notes_ar": "إصلاح تحميل خرائط المدن. زر الخريطة بالشاشة الكاملة (الملاحة تستمر) مع مربع السرعة وشريط أذان صغير. صناديق الخريطة شفافة، واندماج أضيق بين الخريطة والجهة اليمنى.",
- "notes_en": "City map downloads fixed. Full-screen map button (guidance keeps running) with a speed bubble and a small adhan bar. See-through map boxes and a narrower fade between the map and the right side."
+ "sha256": "a505d343b60b0ca7c30d3e0a2648843e69fc1c70b80b9bfad09c516622088bfc",
+ "size": 53880420,
+ "notes_ar": "صندوق الوقت: اليوم والتاريخ الميلادي والهجري أكبر، وحالة الهاتف والإنترنت تحت الوقت ومتزامنة مع جهاز السيارة. إصلاح تحميل الخرائط، الخريطة بالشاشة الكاملة، صناديق شفافة، وتنظيف الكود.",
+ "notes_en": "Clock box: bigger day, date and Hijri date; phone and internet status under the time, in step with the car screen. Map download fix, full-screen map, see-through boxes, and code clean-up."
 }
