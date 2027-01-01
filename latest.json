@@ -1,9 +1,9 @@
 {
- "versionCode": 19,
- "versionName": "1.7.1",
- "apk": "apk/CarScreen-1.7.1.apk",
- "sha256": "fd2b9520280b6c53d7bc804d7678ccd1165ad0f99bc8ed59e4dd1751a87b5969",
- "size": 53881472,
- "notes_ar": "موقعك على الخريطة صار سيارة سوداء صغيرة تتجه باتجاه سيرك. تحميل الخرائط: لا يُطلب تحميل ما هو محفوظ بعد التحديث، النسبة لا تتراجع، الحد اليومي يحسب التحميل الفعلي فقط، ورسالة انقطاع الإنترنت بالعربي.",
- "notes_en": "Your place on the map is now a small black car facing the way you drive. Map downloads: saved areas stay saved after updates, progress never goes back, the daily limit counts real downloads only, and a clear message when the internet drops."
+ "versionCode": 20,
+ "versionName": "1.7.2",
+ "apk": "apk/CarScreen-1.7.2.apk",
+ "sha256": "7890d91b25235dd237683ae71b0388250d250b5fb9b8c5a8990db81d64493389",
+ "size": 53896804,
+ "notes_ar": "تنبيه صوتي قبل بوابات سالك ودرب، وعددها وتكلفتها التقديرية في التقرير الشهري. عرض طريق أسرع أثناء التنقل. تذكير بالصلاة في الطريق مع أقرب مسجد. نطق حد السرعة الجديد. تذكير صيانة الإطارات والفرامل وفلتر الهواء بالكيلومترات. الخريطة تصغر مع ارتفاع السرعة. صورة سيارة أوضح على الخريطة.",
+ "notes_en": "Spoken alert before Salik and Darb gates, with crossings and estimated cost in the monthly report. Faster route offer while navigating. Prayer reminder on the road with the nearest mosque. The new speed limit is spoken. Tyre, brake and air filter reminders by distance. The map zooms out at higher speed. A sharper car on the map."
 }
