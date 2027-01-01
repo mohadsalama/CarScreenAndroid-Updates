@@ -1,9 +1,9 @@
 {
- "versionCode": 18,
+ "versionCode": 19,
  "versionName": "1.7.1",
  "apk": "apk/CarScreen-1.7.1.apk",
- "sha256": "a505d343b60b0ca7c30d3e0a2648843e69fc1c70b80b9bfad09c516622088bfc",
- "size": 53880420,
- "notes_ar": "صندوق الوقت: اليوم والتاريخ الميلادي والهجري أكبر، وحالة الهاتف والإنترنت تحت الوقت ومتزامنة مع جهاز السيارة. إصلاح تحميل الخرائط، الخريطة بالشاشة الكاملة، صناديق شفافة، وتنظيف الكود.",
- "notes_en": "Clock box: bigger day, date and Hijri date; phone and internet status under the time, in step with the car screen. Map download fix, full-screen map, see-through boxes, and code clean-up."
+ "sha256": "fd2b9520280b6c53d7bc804d7678ccd1165ad0f99bc8ed59e4dd1751a87b5969",
+ "size": 53881472,
+ "notes_ar": "موقعك على الخريطة صار سيارة سوداء صغيرة تتجه باتجاه سيرك. تحميل الخرائط: لا يُطلب تحميل ما هو محفوظ بعد التحديث، النسبة لا تتراجع، الحد اليومي يحسب التحميل الفعلي فقط، ورسالة انقطاع الإنترنت بالعربي.",
+ "notes_en": "Your place on the map is now a small black car facing the way you drive. Map downloads: saved areas stay saved after updates, progress never goes back, the daily limit counts real downloads only, and a clear message when the internet drops."
 }
