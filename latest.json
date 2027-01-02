@@ -1,9 +1,9 @@
 {
- "versionCode": 20,
+ "versionCode": 21,
  "versionName": "1.7.2",
  "apk": "apk/CarScreen-1.7.2.apk",
- "sha256": "7890d91b25235dd237683ae71b0388250d250b5fb9b8c5a8990db81d64493389",
+ "sha256": "0bf4d952860861f0f9afe0ac274fc395aabb9e8ea9042583b2e661c58c4d836f",
  "size": 53896804,
- "notes_ar": "تنبيه صوتي قبل بوابات سالك ودرب، وعددها وتكلفتها التقديرية في التقرير الشهري. عرض طريق أسرع أثناء التنقل. تذكير بالصلاة في الطريق مع أقرب مسجد. نطق حد السرعة الجديد. تذكير صيانة الإطارات والفرامل وفلتر الهواء بالكيلومترات. الخريطة تصغر مع ارتفاع السرعة. صورة سيارة أوضح على الخريطة.",
- "notes_en": "Spoken alert before Salik and Darb gates, with crossings and estimated cost in the monthly report. Faster route offer while navigating. Prayer reminder on the road with the nearest mosque. The new speed limit is spoken. Tyre, brake and air filter reminders by distance. The map zooms out at higher speed. A sharper car on the map."
+ "notes_ar": "استجابة أسرع بعد التشغيل للخريطة وعداد السرعة. زر تشغيل وإيقاف الموسيقى يعمل دائمًا ويظهر السهم عند الإيقاف والخطين أثناء التشغيل. تنبيه بوابات سالك ودرب وتكلفتها، طريق أسرع، تذكير الصلاة في الطريق، نطق حد السرعة، وتذكير الصيانة بالكيلومترات.",
+ "notes_en": "Faster response after start for the map and speedometer. The music play/pause button always works, showing the arrow when paused and two bars while playing. Salik and Darb gate alerts with cost, faster route, prayer reminder on the road, spoken speed limit, and service reminders by distance."
 }
